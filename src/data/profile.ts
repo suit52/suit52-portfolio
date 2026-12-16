@@ -104,9 +104,9 @@ export const experience = [
     location: "Gurugram, India",
     href: "https://supersixsports.com/",
     highlights: [
-      "Engineering on Fantasy Akhada — flagship daily fantasy sports product of Super Six Sports Gaming (supersixsports.com): cricket, football, kabaddi, 5M+ users.",
-      "Scaled contest, lineup, scoring, and wallet flows for real-time DFS gameplay with low-latency APIs and reliable settlement.",
-      "Improved backend reliability for peak match-day traffic, payments, and withdrawals on India’s fantasy gaming stack.",
+      "Flagship daily fantasy sports stack at Super Six Sports Gaming — cricket, football, and kabaddi engagement for millions of users.",
+      "Same product class as India’s DFS leaders (e.g. Dream11): live scoring pipelines, contest engines, and wallets that must stay correct under IPL-level spikes.",
+      "Scaled lineup, points, and settlement APIs with low latency; hardened payments and withdrawals for peak match-day traffic.",
     ],
   },
   {
