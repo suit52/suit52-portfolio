@@ -1,8 +1,8 @@
 export const profile = {
   name: "Rahul Kumar Sinha",
   shortName: "Rahul Kumar Sinha",
-  role: "Backend Engineer",
-  location: "Gurgaon, India",
+  role: "Software Engineer",
+  location: "Hyderabad, India",
   introLine: "Engineer @ Tanla Platforms",
   education: {
     degree: "B.Tech",
@@ -12,7 +12,7 @@ export const profile = {
     image: "/ism-dhanbad.jpg",
     imageCredit: "IIT (ISM) Dhanbad campus — Wikimedia Commons (CC BY-SA)",
   },
-  tagline: "Backend & distributed systems · Ex-Zomato · Fantasy gaming @ Super Six Sports",
+  tagline: "Backend & distributed systems · Ex-Zomato · Fantasy gaming @ Super Six Sports Gaming",
   bio: [
     "I build high-performance backend ecosystems with Go and Java — REST and gRPC APIs, data layers, and microservices that hold up under real traffic.",
     "Grounded in a B.Tech from IIT (ISM) Dhanbad; today I engineer communication and platform systems at Tanla, and write about backend craft on Medium.",
