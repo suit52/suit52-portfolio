@@ -88,24 +88,60 @@ export default function App() {
           <p className="font-mono text-xs tracking-[0.25em] text-accent mb-4">
             Identity // Bio
           </p>
-          <div className="flex flex-col md:flex-row md:items-center gap-6 mb-4">
-            <img
-              src="https://avatars.githubusercontent.com/u/68330085?v=4"
-              alt={profile.name}
-              className="w-24 h-24 md:w-28 md:h-28 rounded-2xl border border-line object-cover"
-            />
-            <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
-              {profile.name}
-            </h1>
-          </div>
-          <p className="text-lg text-slate-300 mb-8 max-w-2xl">{profile.tagline}</p>
 
-          <div className="grid md:grid-cols-2 gap-6 max-w-5xl mb-12">
-            {profile.bio.map((p) => (
-              <p key={p.slice(0, 24)} className="text-slate-300 leading-relaxed text-sm md:text-base border-l-2 border-accent/40 pl-4">
-                {p}
+          <div className="grid lg:grid-cols-[1fr_280px] gap-10 items-start mb-8">
+            <div>
+              <p className="font-mono text-sm md:text-base text-glow mb-3 tracking-wide">
+                {profile.introLine}
               </p>
-            ))}
+              <div className="flex flex-col sm:flex-row sm:items-center gap-5 mb-4">
+                <img
+                  src="https://avatars.githubusercontent.com/u/68330085?v=4"
+                  alt={profile.name}
+                  className="w-20 h-20 md:w-24 md:h-24 rounded-2xl border border-line object-cover"
+                />
+                <h1 className="text-4xl md:text-5xl xl:text-6xl font-bold tracking-tight">
+                  {profile.name}
+                </h1>
+              </div>
+              <p className="text-lg text-slate-300 mb-6 max-w-2xl">{profile.tagline}</p>
+
+              <div className="border border-line rounded-xl p-4 md:p-5 bg-panel/30 mb-6 max-w-2xl">
+                <p className="font-mono text-[10px] tracking-[0.2em] text-accent uppercase mb-2">
+                  Education
+                </p>
+                <p className="text-lg font-semibold text-slate-100">
+                  {profile.education.degree},{" "}
+                  <span className="text-glow">{profile.education.institute}</span>
+                </p>
+                <p className="text-sm text-slate-400 mt-2 leading-relaxed">
+                  {profile.education.detail}
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-1 gap-4 max-w-3xl">
+                {profile.bio.map((p) => (
+                  <p
+                    key={p.slice(0, 24)}
+                    className="text-slate-300 leading-relaxed text-sm md:text-base border-l-2 border-accent/40 pl-4"
+                  >
+                    {p}
+                  </p>
+                ))}
+              </div>
+            </div>
+
+            <figure className="relative w-full max-w-[280px] mx-auto lg:mx-0 lg:ml-auto">
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-t from-ink via-ink/40 to-transparent z-10 pointer-events-none" />
+              <img
+                src={profile.education.image}
+                alt="IIT (ISM) Dhanbad campus"
+                className="w-full aspect-[4/5] object-cover rounded-2xl border border-line opacity-55 grayscale contrast-125 brightness-90"
+              />
+              <figcaption className="relative z-20 mt-2 text-center font-mono text-[10px] text-slate-500 leading-snug">
+                IIT (ISM) Dhanbad
+              </figcaption>
+            </figure>
           </div>
 
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4 max-w-5xl">
@@ -212,7 +248,7 @@ export default function App() {
                 </ul>
               </article>
             ))}
-          </motion-div>
+          </div>
         </section>
 
         {/* Projects */}

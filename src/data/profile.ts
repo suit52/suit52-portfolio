@@ -3,10 +3,19 @@ export const profile = {
   shortName: "Rahul Kumar Sinha",
   role: "Backend Engineer",
   location: "Gurgaon, India",
-  tagline: "Distributed systems · Ex-Zomato · SDE @ Tanla",
+  introLine: "Engineer @ Tanla Platforms",
+  education: {
+    degree: "B.Tech",
+    institute: "IIT (ISM) Dhanbad",
+    detail:
+      "Indian Institute of Technology (Indian School of Mines), Dhanbad — foundation in computer science and engineering.",
+    image: "/ism-dhanbad.jpg",
+    imageCredit: "IIT (ISM) Dhanbad campus — Wikimedia Commons (CC BY-SA)",
+  },
+  tagline: "Backend & distributed systems · Ex-Zomato · Fantasy gaming @ Super Six Sports",
   bio: [
-    "I build high-performance backend ecosystems with Go, Java, and service-oriented architectures. I design REST and gRPC APIs, optimize data layers, and ship features that scale to millions of users.",
-    "Beyond production code, I write about backend engineering on Medium and contribute to open source. I care about observability, resilient microservices, and clean delivery pipelines.",
+    "I build high-performance backend ecosystems with Go and Java — REST and gRPC APIs, data layers, and microservices that hold up under real traffic.",
+    "Grounded in a B.Tech from IIT (ISM) Dhanbad; today I engineer communication and platform systems at Tanla, and write about backend craft on Medium.",
   ],
   stats: {
     experienceYears: "5+",
@@ -134,14 +143,14 @@ export const projects = [
     href: "https://www.linkedin.com/in/rahul-sinha-3b6a75153/",
   },
   {
-    id: "fantasy-akhada",
+    id: "super-six-fantasy",
     date: "2023 — 2024",
     category: "Fantasy Gaming · DFS",
-    title: "Fantasy Akhada @ Super Six Sports",
+    title: "Super Six Sports — Fantasy Gaming",
     tech: ["Java", "Microservices", "Real-time", "Payments"],
     summary:
-      "Daily fantasy sports platform under Super Six Sports Gaming — virtual teams, cash & practice contests, and match-day scale for millions of users.",
-    href: "https://fantasyakhada.com/",
+      "Daily fantasy sports at supersixsports.com — Dream11-grade tech problems: real-time score sync, contest logic, fraud-safe wallets, and backends that survive crore-user match nights without missing a settlement.",
+    href: "https://supersixsports.com/",
   },
   {
     id: "self-project",
@@ -167,7 +176,7 @@ export const projects = [
 
 export const timeline = [
   { year: "2020", label: "Zomato", detail: "Backend engineer — photos, UGC, and gRPC at scale." },
-  { year: "2023", label: "Super Six Sports", detail: "Fantasy Akhada DFS — contests, scoring & platform backend." },
+  { year: "2023", label: "Super Six Sports", detail: "Fantasy gaming DFS — Dream11-class scale, contests & platform backend." },
   { year: "2024", label: "Tanla", detail: "SDE II — distributed systems & communication platform." },
   { year: "2025+", label: "Publish", detail: "Writing on Medium & open-source contributions." },
 ];
