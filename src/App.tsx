@@ -1,4 +1,5 @@
 import {
+  experience,
   profile,
   projects,
   skillGroups,
@@ -43,6 +44,7 @@ function Nav() {
   const items = [
     ["#identity", "Identity"],
     ["#inventory", "Skills"],
+    ["#experience", "Experience"],
     ["#projects", "Projects"],
     ["#logs", "Journey"],
     ["#contact", "Contact"],
@@ -166,6 +168,51 @@ export default function App() {
               </span>
             ))}
           </div>
+        </section>
+
+        {/* Experience */}
+        <section id="experience" className="py-16 max-w-7xl mx-auto px-4 md:px-8 border-b border-line">
+          <p className="font-mono text-xs tracking-[0.25em] text-accent mb-2">
+            // WORK_HISTORY
+          </p>
+          <h2 className="text-2xl md:text-3xl font-bold mb-10">Experience</h2>
+
+          <div className="space-y-6 max-w-4xl">
+            {experience.map((job) => (
+              <article
+                key={`${job.company}-${job.period}`}
+                className="border border-line rounded-xl p-5 md:p-6 bg-panel/40 hover:border-accent/25 transition-colors"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
+                  <div>
+                    <h3 className="text-lg md:text-xl font-bold">
+                      <a
+                        href={job.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="hover:text-glow transition-colors"
+                      >
+                        {job.company}
+                      </a>
+                    </h3>
+                    <p className="text-slate-300 text-sm md:text-base mt-1">{job.role}</p>
+                  </div>
+                  <div className="text-left sm:text-right font-mono text-xs text-slate-500 shrink-0">
+                    <p>{job.period}</p>
+                    <p>{job.location}</p>
+                  </div>
+                </div>
+                <ul className="space-y-2 text-sm text-slate-400 leading-relaxed">
+                  {job.highlights.map((point) => (
+                    <li key={point.slice(0, 48)} className="flex gap-2">
+                      <span className="text-accent shrink-0">▸</span>
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </motion-div>
         </section>
 
         {/* Projects */}

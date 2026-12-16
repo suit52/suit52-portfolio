@@ -84,6 +84,44 @@ export const techMarquee = [
   "Nginx",
 ];
 
+export const experience = [
+  {
+    company: "Zomato",
+    role: "Software Development Engineer",
+    period: "Jul 2020 — Jun 2022",
+    location: "Gurugram, India",
+    href: "https://www.zomato.com/",
+    highlights: [
+      "Backend services for Photos & user-generated content — uploads, moderation, metadata, and delivery at scale.",
+      "Migrated critical services from REST to gRPC, reducing latency by ~40% on high-traffic paths.",
+      "Built and operated microservices for tagging, reviews, and photo management used by millions of users.",
+    ],
+  },
+  {
+    company: "Super Six Sports Gaming",
+    role: "Backend / Platform Engineering — Fantasy Gaming",
+    period: "Jul 2023 — Dec 2024",
+    location: "Gurugram, India",
+    href: "https://supersixsports.com/",
+    highlights: [
+      "Engineering on Fantasy Akhada — flagship daily fantasy sports product of Super Six Sports Gaming (supersixsports.com): cricket, football, kabaddi, 5M+ users.",
+      "Scaled contest, lineup, scoring, and wallet flows for real-time DFS gameplay with low-latency APIs and reliable settlement.",
+      "Improved backend reliability for peak match-day traffic, payments, and withdrawals on India’s fantasy gaming stack.",
+    ],
+  },
+  {
+    company: "Tanla Platforms",
+    role: "Software Development Engineer II",
+    period: "Dec 2024 — Present",
+    location: "Hyderabad, India",
+    href: "https://www.tanla.com/",
+    highlights: [
+      "Building distributed systems and communication-platform services at scale.",
+      "Designing resilient microservices, APIs, and data layers for production workloads.",
+    ],
+  },
+];
+
 export const projects = [
   {
     id: "zomato-ugc",
@@ -94,6 +132,16 @@ export const projects = [
     summary:
       "Backend services for photo uploads, moderation, metadata, and content delivery at Zomato. Migrated critical paths from REST to gRPC, cutting latency by ~40%.",
     href: "https://www.linkedin.com/in/rahul-sinha-3b6a75153/",
+  },
+  {
+    id: "fantasy-akhada",
+    date: "2023 — 2024",
+    category: "Fantasy Gaming · DFS",
+    title: "Fantasy Akhada @ Super Six Sports",
+    tech: ["Java", "Microservices", "Real-time", "Payments"],
+    summary:
+      "Daily fantasy sports platform under Super Six Sports Gaming — virtual teams, cash & practice contests, and match-day scale for millions of users.",
+    href: "https://fantasyakhada.com/",
   },
   {
     id: "self-project",
@@ -118,8 +166,8 @@ export const projects = [
 ];
 
 export const timeline = [
-  { year: "2020", label: "Genesis", detail: "Joined Zomato as backend engineer — photos & UGC." },
-  { year: "2022", label: "Scale", detail: "gRPC migrations, microservices, high-traffic APIs." },
-  { year: "2024", label: "Tanla", detail: "SDE at Tanla Platforms — distributed systems." },
+  { year: "2020", label: "Zomato", detail: "Backend engineer — photos, UGC, and gRPC at scale." },
+  { year: "2023", label: "Super Six Sports", detail: "Fantasy Akhada DFS — contests, scoring & platform backend." },
+  { year: "2024", label: "Tanla", detail: "SDE II — distributed systems & communication platform." },
   { year: "2025+", label: "Publish", detail: "Writing on Medium & open-source contributions." },
 ];
